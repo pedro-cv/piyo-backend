@@ -57,7 +57,7 @@ services:
       - "8080"
 
   martin:
-    image: ghcr.io/maplibre/martin:1.16.1
+    image: ghcr.io/maplibre/martin:2.0.0
     restart: unless-stopped
     command: ["--config", "/config/martin.yaml"]
     volumes:
